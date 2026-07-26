@@ -1,0 +1,45 @@
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога 2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\user\Desktop\Уроки\3 курс\2 семестр\СВКС Струнилин\прога_большая_правильная\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\0\Desktop\уроки\3 курс\2 семестр\СВКС(Струнилин)\Новая папка\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
